@@ -1,0 +1,35 @@
+body{
+    background-color: black;
+}
+
+p{
+    color: grey;
+}
+h1{
+    color: bisque;
+}
+#p1{
+    color: aqua;
+}
+#p2{
+    color: red;
+}
+#p3{
+    color: green;
+}
+#p4{
+    color: yellow;
+}
+#p1{
+    font-family: cursive; font-size: 16px;
+}
+
+body{
+    margin: 0px;
+}
+.box{
+    margin: 5px solid;
+    font-size: 5em;
+    width: 250px;
+    height: 250px;
+}
